@@ -16,6 +16,7 @@ public class PruebaMGCG {
     public static void main(String[] args) {
         System.out.println("Hola mundo en java");
         System.out.println("Quinto");
+        System.out.println("Computacion");
     }
     
 }
